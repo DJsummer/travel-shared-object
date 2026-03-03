@@ -1,0 +1,3 @@
+admin:
+admin@travel.com   admin123
+test@test.com   tester

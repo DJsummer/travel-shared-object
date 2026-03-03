@@ -1,0 +1,1024 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西安7天游攻略 - 12月中旬浪漫之旅</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background-color: #FFFFFF;
+        }
+        .card {
+            background-color: white;
+            border: 1px solid #E5E7EB;
+            border-radius: 1.25rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            overflow: hidden;
+            position: relative;
+        }
+        .highlight-gradient-blue {
+            background: linear-gradient(135deg, rgba(59, 130, 246, 0), rgba(59, 130, 246, 0.05));
+        }
+        .highlight-gradient-red {
+            background: linear-gradient(135deg, rgba(239, 68, 68, 0), rgba(239, 68, 68, 0.05));
+        }
+        .highlight-gradient-yellow {
+            background: linear-gradient(135deg, rgba(234, 179, 8, 0), rgba(234, 179, 8, 0.05));
+        }
+        .highlight-gradient-green {
+            background: linear-gradient(135deg, rgba(34, 197, 94, 0), rgba(34, 197, 94, 0.05));
+        }
+        .highlight-gradient-purple {
+            background: linear-gradient(135deg, rgba(168, 85, 247, 0), rgba(168, 85, 247, 0.05));
+        }
+        .highlight-gradient-orange {
+            background: linear-gradient(135deg, rgba(249, 115, 22, 0), rgba(249, 115, 22, 0.05));
+        }
+        .highlight-gradient-teal {
+            background: linear-gradient(135deg, rgba(20, 184, 166, 0), rgba(20, 184, 166, 0.05));
+        }
+        .day-card {
+            border-left: 4px solid #3B82F6;
+        }
+        .weather-card {
+            border-left: 4px solid #F97316;
+        }
+        .food-card {
+            border-left: 4px solid #EF4444;
+        }
+        .transport-card {
+            border-left: 4px solid #22C55E;
+        }
+        .accommodation-card {
+            border-left: 4px solid #8B5CF6;
+        }
+        .info-card {
+            border-left: 4px solid #14B8A6;
+        }
+        .activity-card {
+            border-left: 4px solid #EAB308;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <div class="max-w-7xl mx-auto p-4 md:p-8">
+        
+        <!-- 返回首页按钮 -->
+        <div class="mb-6 flex items-center justify-between">
+            <a href="../index.html" class="inline-flex items-center text-blue-600 hover:text-blue-800 transition">
+                <i class="fas fa-arrow-left mr-2"></i>返回首页
+            </a>
+            <span class="inline-block bg-gradient-to-r from-yellow-400 to-orange-500 text-white text-sm font-bold px-4 py-2 rounded-full shadow-lg">
+                <i class="fas fa-star mr-2"></i>推荐玩法 - 可作为模板参考
+            </span>
+        </div>
+
+        <!-- 标题卡片 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-8 flex flex-col justify-center items-center text-center relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-4">西安7天游攻略</h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-6">12月中旬浪漫之旅</p>
+                <div class="flex items-center space-x-6 text-gray-500">
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-calendar-days mr-2"></i>
+                        <span>2024年12月15日 - 21日</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-users mr-2"></i>
+                        <span>情侣/夫妻</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-map-marker-alt mr-2"></i>
+                        <span>西安市区及周边</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 概览卡片 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-2 p-6 flex flex-col justify-center relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-red"></div>
+                <div class="flex items-center mb-4">
+                    <i class="fa-solid fa-temperature-low text-3xl text-red-500 mr-4"></i>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">天气概况</h3>
+                        <p class="text-gray-600">12月中旬西安气温</p>
+                    </div>
+                </div>
+                <div class="flex justify-between items-end">
+                    <div class="text-center">
+                        <p class="text-gray-500 text-sm">最低气温</p>
+                        <p class="text-5xl font-bold text-red-500">-5℃</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="text-gray-500 text-sm">最高气温</p>
+                        <p class="text-5xl font-bold text-red-500">11℃</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 mt-4">干冷气候，昼夜温差大，以晴天为主</p>
+            </div>
+            <div class="card md:col-span-2 p-6 flex flex-col justify-center relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+                <div class="flex items-center mb-4">
+                    <i class="fa-solid fa-subway text-3xl text-green-500 mr-4"></i>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-800">交通方式</h3>
+                        <p class="text-gray-600">公共交通出行</p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <i class="fa-solid fa-train text-2xl text-green-600 mb-2"></i>
+                        <p class="font-semibold text-gray-800">地铁为主</p>
+                        <p class="text-sm text-gray-600">覆盖主要景点</p>
+                    </div>
+                    <div class="bg-green-50 p-4 rounded-lg">
+                        <i class="fa-solid fa-bus text-2xl text-green-600 mb-2"></i>
+                        <p class="font-semibold text-gray-800">公交接驳</p>
+                        <p class="text-sm text-gray-600">景点间转换</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 行程概览 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-purple"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-route text-purple-500 mr-3"></i>
+                    7天行程概览
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-7 gap-4">
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第1天</p>
+                        <p class="text-xs text-gray-500">12月15日</p>
+                        <p class="text-xs text-gray-700 mt-2">钟楼、鼓楼、回民街</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第2天</p>
+                        <p class="text-xs text-gray-500">12月16日</p>
+                        <p class="text-xs text-gray-700 mt-2">兵马俑、华清宫</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第3天</p>
+                        <p class="text-xs text-gray-500">12月17日</p>
+                        <p class="text-xs text-gray-700 mt-2">陕历博、大雁塔、大唐不夜城</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第4天</p>
+                        <p class="text-xs text-gray-500">12月18日</p>
+                        <p class="text-xs text-gray-700 mt-2">古城墙、书院门、碑林博物馆</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第5天</p>
+                        <p class="text-xs text-gray-500">12月19日</p>
+                        <p class="text-xs text-gray-700 mt-2">小雁塔、大兴善寺、小寨商圈</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第6天</p>
+                        <p class="text-xs text-gray-500">12月20日</p>
+                        <p class="text-xs text-gray-700 mt-2">秦岭野生动物园/翠华山、温泉</p>
+                    </div>
+                    <div class="bg-purple-50 p-4 rounded-lg text-center">
+                        <p class="text-sm text-purple-600 font-semibold">第7天</p>
+                        <p class="text-xs text-gray-500">12月21日</p>
+                        <p class="text-xs text-gray-700 mt-2">购物、返程</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第一天详细行程 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 day-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800 flex items-center">
+                            <i class="fa-solid fa-calendar-day text-blue-500 mr-3"></i>
+                            第一天：市区核心景点初探
+                        </h2>
+                        <p class="text-gray-600">12月15日 | 钟楼、鼓楼、回民街文化美食之旅</p>
+                    </div>
+                    <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-semibold">
+                        轻松游览
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- 上午行程 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                            <i class="fa-solid fa-sun text-yellow-500 mr-2"></i>
+                            上午行程
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-sm text-gray-500">08:30-09:00</p>
+                                <p class="font-medium text-gray-800">酒店早餐，办理入住</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">09:30-11:30</p>
+                                <p class="font-medium text-gray-800">游览【钟楼】</p>
+                                <p class="text-sm text-gray-600">门票：30元/人，学生票15元/人</p>
+                                <p class="text-sm text-gray-600">开放时间：8:30-18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 中午行程 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                            <i class="fa-solid fa-utensils text-red-500 mr-2"></i>
+                            中午用餐
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-sm text-gray-500">11:30-13:00</p>
+                                <p class="font-medium text-gray-800">回民街午餐</p>
+                                <p class="text-sm text-gray-600">推荐：老米家羊肉泡馍</p>
+                                <p class="text-sm text-gray-600">人均消费：30-50元</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 下午行程 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                            <i class="fa-solid fa-moon text-purple-500 mr-2"></i>
+                            下午行程
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-sm text-gray-500">13:30-15:00</p>
+                                <p class="font-medium text-gray-800">游览【鼓楼】</p>
+                                <p class="text-sm text-gray-600">门票：30元/人，学生票15元/人</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">15:30-17:00</p>
+                                <p class="font-medium text-gray-800">游览【回民街】</p>
+                                <p class="text-sm text-gray-600">品尝各种小吃</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 晚上活动 -->
+                <div class="mt-6 bg-blue-50 p-5 rounded-lg">
+                    <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-star text-yellow-500 mr-2"></i>
+                        晚上活动
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <p class="text-sm text-gray-500">18:00-19:00</p>
+                            <p class="font-medium text-gray-800">晚餐</p>
+                            <p class="text-sm text-gray-600">推荐：子午路张记肉夹馍</p>
+                            <p class="text-sm text-gray-600">人均消费：20-30元</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">19:30-20:30</p>
+                            <p class="font-medium text-gray-800">欣赏钟鼓楼夜景</p>
+                            <p class="text-sm text-gray-600">最佳观赏点：开元商城五楼观景台（免费）</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第二天详细行程 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 day-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <div class="flex items-center justify-between mb-6">
+                    <div>
+                        <h2 class="text-2xl font-bold text-gray-800 flex items-center">
+                            <i class="fa-solid fa-calendar-day text-blue-500 mr-3"></i>
+                            第二天：兵马俑与华清宫深度游
+                        </h2>
+                        <p class="text-gray-600">12月16日 | 世界文化遗产探秘之旅</p>
+                    </div>
+                    <div class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full font-semibold">
+                        文化探索
+                    </div>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 上午行程 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                            <i class="fa-solid fa-sun text-yellow-500 mr-2"></i>
+                            上午行程
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-sm text-gray-500">07:00-07:30</p>
+                                <p class="font-medium text-gray-800">酒店早餐</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">07:30-08:30</p>
+                                <p class="font-medium text-gray-800">前往华清宫</p>
+                                <p class="text-sm text-gray-600">地铁2号线→1号线→9号线至华清池站</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">09:00-11:30</p>
+                                <p class="font-medium text-gray-800">游览【华清宫】</p>
+                                <p class="text-sm text-gray-600">门票：120元/人，学生票60元/人</p>
+                                <p class="text-sm text-gray-600">开放时间：7:30-18:10</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 下午行程 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                            <i class="fa-solid fa-moon text-purple-500 mr-2"></i>
+                            下午行程
+                        </h3>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="text-sm text-gray-500">11:30-13:00</p>
+                                <p class="font-medium text-gray-800">华清宫景区内用餐</p>
+                                <p class="text-sm text-gray-600">推荐：朱小家一口香（自助餐19.9元）</p>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-500">13:30-16:30</p>
+                                <p class="font-medium text-gray-800">游览【秦始皇兵马俑博物馆】</p>
+                                <p class="text-sm text-gray-600">门票：120元/人，学生票60元/人</p>
+                                <p class="text-sm text-gray-600">开放时间：8:30-16:30</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 晚上返回 -->
+                <div class="mt-6 bg-blue-50 p-5 rounded-lg">
+                    <h3 class="text-lg font-semibold text-blue-800 mb-3 flex items-center">
+                        <i class="fa-solid fa-arrow-left text-blue-500 mr-2"></i>
+                        晚上返回
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <p class="text-sm text-gray-500">17:00-18:30</p>
+                            <p class="font-medium text-gray-800">返回市区</p>
+                            <p class="text-sm text-gray-600">可乘坐景区直通车直达大雁塔（末班车17:30）</p>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-500">19:00-20:00</p>
+                            <p class="font-medium text-gray-800">晚餐</p>
+                            <p class="text-sm text-gray-600">推荐：西安饭庄（临潼店）</p>
+                            <p class="text-sm text-gray-600">人均消费：60-80元</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 第三天至第七天简要行程 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 day-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-calendar-week text-blue-500 mr-3"></i>
+                    第三天至第七天行程摘要
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 第三天 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3">第三天：陕西历史文化精华</h3>
+                        <p class="text-sm text-gray-600 mb-3">12月17日 | 穿越千年的历史文化之旅</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• 09:00-12:00 游览【陕西历史博物馆】</li>
+                            <li>• 12:00-13:30 小寨商圈午餐</li>
+                            <li>• 14:00-17:00 游览【大雁塔】</li>
+                            <li>• 17:30-19:00 游览【大唐不夜城】</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 第四天 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3">第四天：古城墙与书院文化</h3>
+                        <p class="text-sm text-gray-600 mb-3">12月18日 | 漫步古城墙，体验书院文化</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• 09:00-12:00 游览【西安古城墙】</li>
+                            <li>• 12:00-13:30 书院门文化街午餐</li>
+                            <li>• 14:00-16:00 游览【书院门文化街】</li>
+                            <li>• 16:30-18:00 游览【碑林博物馆】</li>
+                            <li>• 20:00-21:00 观看【《梦长安》演出】</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 第五天 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3">第五天：小雁塔与城市休闲</h3>
+                        <p class="text-sm text-gray-600 mb-3">12月19日 | 宁静的历史园林与现代都市体验</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• 09:00-12:00 游览【小雁塔】</li>
+                            <li>• 12:00-13:30 小雁塔附近午餐</li>
+                            <li>• 14:00-17:00 游览【大兴善寺】</li>
+                            <li>• 17:30-19:00 游览【小寨商圈】</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 第六天 -->
+                    <div class="bg-blue-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3">第六天：秦岭自然风光与温泉体验</h3>
+                        <p class="text-sm text-gray-600 mb-3">12月20日 | 远离喧嚣，亲近自然</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• 09:00-17:00 游览【秦岭野生动物园】或【翠华山】</li>
+                            <li>• 12:00-13:30 景区内或周边农家乐用餐</li>
+                            <li>• 15:00-17:00 【温泉体验】</li>
+                            <li>• 19:30-21:00 晚餐</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 第七天 -->
+                    <div class="bg-blue-50 p-5 rounded-lg md:col-span-2">
+                        <h3 class="text-lg font-semibold text-blue-800 mb-3">第七天：购物与返程准备</h3>
+                        <p class="text-sm text-gray-600 mb-3">12月21日 | 满载而归的购物之旅</p>
+                        <ul class="text-sm text-gray-700 space-y-1">
+                            <li>• 08:00-09:00 酒店早餐，办理退房</li>
+                            <li>• 09:30-12:00 【购物时间】</li>
+                            <li>• 12:00-13:30 午餐（最后一餐）</li>
+                            <li>• 14:00-15:00 【最后的留恋】</li>
+                            <li>• 15:30 前往机场或火车站</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 天气情况与行前准备 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-2 p-6 weather-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-orange"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-cloud-sun text-orange-500 mr-3"></i>
+                    天气情况与着装建议
+                </h2>
+                
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">12月中旬西安天气状况</h3>
+                        <ul class="text-gray-700 space-y-1">
+                            <li>• 气温范围：-5℃至11℃</li>
+                            <li>• 昼夜温差：可达10-15℃</li>
+                            <li>• 天气特点：以晴天为主，雨水较少，基本不会下雪</li>
+                            <li>• 气候类型：干冷气候，空气湿度较低</li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">洋葱式穿搭策略</h3>
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                            <div class="bg-orange-50 p-3 rounded-lg">
+                                <p class="font-medium text-orange-800">内层</p>
+                                <p class="text-sm text-gray-700">保暖内衣或薄毛衣，贴身锁温</p>
+                            </div>
+                            <div class="bg-orange-50 p-3 rounded-lg">
+                                <p class="font-medium text-orange-800">中层</p>
+                                <p class="text-sm text-gray-700">抓绒衣或厚毛衣，增加保暖效果</p>
+                            </div>
+                            <div class="bg-orange-50 p-3 rounded-lg">
+                                <p class="font-medium text-orange-800">外层</p>
+                                <p class="text-sm text-gray-700">长款羽绒服或厚棉衣，防风抗冻</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">必备配饰</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">围巾</span>
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">帽子</span>
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">手套</span>
+                            <span class="bg-orange-100 text-orange-800 px-3 py-1 rounded-full text-sm">防滑运动鞋</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card md:col-span-2 p-6 weather-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-orange"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-suitcase-rolling text-orange-500 mr-3"></i>
+                    必备物品清单
+                </h2>
+                
+                <div class="space-y-4">
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">护肤用品</h3>
+                        <div class="bg-orange-50 p-3 rounded-lg">
+                            <p class="text-gray-700">由于空气干燥，需携带保湿霜、润唇膏、护手霜等</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">证件类</h3>
+                        <div class="bg-orange-50 p-3 rounded-lg">
+                            <p class="text-gray-700">身份证、学生证（如有）、老年证（65岁以上）</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">电子设备</h3>
+                        <div class="bg-orange-50 p-3 rounded-lg">
+                            <p class="text-gray-700">充电宝、相机、充电器，记得带上暖宝宝给手机保温</p>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold text-gray-800 mb-2">其他</h3>
+                        <div class="bg-orange-50 p-3 rounded-lg">
+                            <p class="text-gray-700">保温杯、雨具（以防万一）、舒适的双肩包</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 住宿推荐 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 accommodation-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-purple"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-bed text-purple-500 mr-3"></i>
+                    住宿推荐与区域选择
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                    <!-- 钟楼/鼓楼商圈 -->
+                    <div class="bg-purple-50 p-5 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-lg font-semibold text-purple-800">钟楼/鼓楼商圈</h3>
+                            <div class="flex text-yellow-400">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• 地铁2号线和6号线交汇</li>
+                            <li>• 钟楼、鼓楼、回民街步行可达</li>
+                            <li>• 商业配套完善</li>
+                        </ul>
+                        <p class="text-sm font-medium text-purple-700">推荐酒店：</p>
+                        <p class="text-sm text-gray-600">西安钟楼美居酒店、西安钟楼诺富特酒店、西安钟楼桔子水晶酒店</p>
+                    </div>
+                    
+                    <!-- 大雁塔/小寨商圈 -->
+                    <div class="bg-purple-50 p-5 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-lg font-semibold text-purple-800">大雁塔/小寨商圈</h3>
+                            <div class="flex text-yellow-400">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• 文化氛围浓厚</li>
+                            <li>• 地铁3号线、4号线覆盖</li>
+                            <li>• 相比钟楼商圈更显宁静</li>
+                        </ul>
+                        <p class="text-sm font-medium text-purple-700">推荐酒店：</p>
+                        <p class="text-sm text-gray-600">万澳酒店、西安吾悦酒店、西安栖玥酒店</p>
+                    </div>
+                    
+                    <!-- 南门/永宁门区域 -->
+                    <div class="bg-purple-50 p-5 rounded-lg">
+                        <div class="flex items-center justify-between mb-3">
+                            <h3 class="text-lg font-semibold text-purple-800">南门/永宁门区域</h3>
+                            <div class="flex text-yellow-400">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+                        <ul class="text-sm text-gray-700 space-y-1 mb-4">
+                            <li>• 可近距离体验古城墙文化</li>
+                            <li>• 地铁2号线直达</li>
+                            <li>• 环境安静</li>
+                        </ul>
+                        <p class="text-sm font-medium text-purple-700">推荐酒店：</p>
+                        <p class="text-sm text-gray-600">西安钟楼永宁门桔子水晶酒店、西安钟楼南门漫心酒店</p>
+                    </div>
+                </div>
+                
+                <!-- 精选酒店推荐 -->
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">舒适型酒店精选推荐</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 钟楼区域精选酒店 -->
+                    <div class="bg-purple-50 p-5 rounded-lg">
+                        <h4 class="text-lg font-semibold text-purple-800 mb-3">钟楼区域精选酒店</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="font-medium text-gray-800">西安钟楼美居酒店</p>
+                                <p class="text-sm text-gray-600">评分：4.8/5 | 参考价格：400-600元/晚</p>
+                                <p class="text-sm text-gray-700">位置：距离钟楼步行1公里，毗邻回民街</p>
+                                <p class="text-sm text-gray-700">特色：免费汉服体验、免费夜宵、法式风格设计</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">西安钟楼诺富特酒店</p>
+                                <p class="text-sm text-gray-600">评分：4.7/5 | 参考价格：500-700元/晚</p>
+                                <p class="text-sm text-gray-700">位置：毗邻地铁2号线钟楼站</p>
+                                <p class="text-sm text-gray-700">特色：配备免费有线及无线上网、智能窗帘、智能马桶</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 大雁塔区域精选酒店 -->
+                    <div class="bg-purple-50 p-5 rounded-lg">
+                        <h4 class="text-lg font-semibold text-purple-800 mb-3">大雁塔区域精选酒店</h4>
+                        <div class="space-y-4">
+                            <div>
+                                <p class="font-medium text-gray-800">万澳酒店（大雁塔小寨地铁站店）</p>
+                                <p class="text-sm text-gray-600">评分：4.7/5 | 参考价格：350-550元/晚</p>
+                                <p class="text-sm text-gray-700">位置：距离区域中心步行1公里，可远眺大雁塔</p>
+                                <p class="text-sm text-gray-700">特色：全屋暖气、免费客房WiFi、窗外好景</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">西安栖玥酒店（陕西历史博物馆小寨地铁站店）</p>
+                                <p class="text-sm text-gray-600">评分：4.6/5 | 参考价格：380-580元/晚</p>
+                                <p class="text-sm text-gray-700">位置：距离区域中心步行1.7公里</p>
+                                <p class="text-sm text-gray-700">特色：徒步大雁塔，不夜城观千年历史</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 美食推荐 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 food-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-red"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-utensils text-red-500 mr-3"></i>
+                    西安特色美食地图
+                </h2>
+                
+                <!-- 肉夹馍专题推荐 -->
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">肉夹馍专题推荐</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full bg-white rounded-lg shadow-sm">
+                            <thead class="bg-red-50">
+                                <tr>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">区域</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">店名</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">地址</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">人均消费</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">特色</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">推荐指数</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">钟楼/回民街</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">子午路张记肉夹馍</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">回民街内</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">20-30元</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">馍酥肉烂，西安肉夹馍代表</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">★★★★★</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">钟楼/回民街</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">秦豫肉夹馍</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">书院门附近</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">25-35元</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">馍脆肉厚，肉质鲜嫩</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">★★★★★</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">小寨</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">子午路张记肉夹馍(小寨店)</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">小寨西路</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">20-30元</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">肉夹馍配生汆丸子汤</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">★★★★☆</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- 羊肉泡馍专题推荐 -->
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">羊肉泡馍专题推荐</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full bg-white rounded-lg shadow-sm">
+                            <thead class="bg-red-50">
+                                <tr>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">区域</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">店名</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">地址</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">人均消费</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">特色</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-red-700">推荐指数</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">回民街</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">老米家羊肉泡馍</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">大皮院</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">30-50元</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">自己掰馍，汤浓肉烂</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">★★★★★</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">书院门</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">同盛斋牛羊肉泡馍</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">书院门附近</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">40-60元</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">汤浓肉烂，配月牙饼</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">★★★★★</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- 其他必尝美食 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-red-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-red-800 mb-3">其他必尝美食</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">凉皮类</p>
+                                <p class="text-sm text-gray-700">• 魏家凉皮：秘制麻酱凉皮，配秘制八宝粥</p>
+                                <p class="text-sm text-gray-700">• 周承凉皮：多家分店，口感爽滑</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">面食类</p>
+                                <p class="text-sm text-gray-700">• 秦东大老碗：三合一菠菜面</p>
+                                <p class="text-sm text-gray-700">• 陕户手工软面：手工制作，口感筋道</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-red-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-red-800 mb-3">小吃与陕菜</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">小吃类</p>
+                                <p class="text-sm text-gray-700">• 贾三灌汤包：皮薄馅大，汤汁鲜美</p>
+                                <p class="text-sm text-gray-700">• 定家小酥肉：回民街特色</p>
+                                <p class="text-sm text-gray-700">• 陕拾叁冰淇淋：特色陕西口味</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">陕菜类</p>
+                                <p class="text-sm text-gray-700">• 长安大牌档：葫芦鸡、妃子笑</p>
+                                <p class="text-sm text-gray-700">• 永兴坊：集合陕西各地特色小吃</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 交通指南 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 transport-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-green"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-subway text-green-500 mr-3"></i>
+                    公共交通出行指南
+                </h2>
+                
+                <!-- 地铁线路总览 -->
+                <div class="mb-6">
+                    <h3 class="text-xl font-semibold text-gray-800 mb-4">西安地铁线路总览</h3>
+                    <div class="overflow-x-auto">
+                        <table class="w-full bg-white rounded-lg shadow-sm">
+                            <thead class="bg-green-50">
+                                <tr>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-green-700">线路</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-green-700">起止站点</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-green-700">运营时间</th>
+                                    <th class="px-4 py-3 text-left text-sm font-semibold text-green-700">主要景点</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">1号线</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">纺织城-咸阳西站</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">6:00-23:30</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">五路口、洒金桥（回民街）</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">2号线</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">草滩-常宁宫</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">6:00-23:45</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">钟楼、永宁门（城墙）、小寨（陕历博）、南稍门（小雁塔）</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">3号线</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">保税区-鱼化寨</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">6:00-23:00</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">大雁塔、小寨</td>
+                                </tr>
+                                <tr>
+                                    <td class="px-4 py-3 text-sm text-gray-700">9号线</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">纺织城-秦陵西</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">6:00-22:30</td>
+                                    <td class="px-4 py-3 text-sm text-gray-700">华清池、可换乘至兵马俑</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                
+                <!-- 主要景点间交通 -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-green-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-green-800 mb-3">主要景点间交通</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">钟楼→兵马俑</p>
+                                <p class="text-sm text-gray-700">地铁2号线→1号线→9号线至华清池站→临潼游613路→兵马俑（约1.5小时）</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">钟楼→华清宫</p>
+                                <p class="text-sm text-gray-700">地铁2号线→1号线→9号线至华清池站（约1小时）</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">钟楼→陕西历史博物馆</p>
+                                <p class="text-sm text-gray-700">地铁2号线→小寨站（E口出）→步行600米（约10分钟）</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-green-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-green-800 mb-3">地铁票价与优惠</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">票价</p>
+                                <p class="text-sm text-gray-700">起步价：2元（6公里以内）</p>
+                                <p class="text-sm text-gray-700">6-10公里：3元</p>
+                                <p class="text-sm text-gray-700">10-14公里：4元</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">优惠政策</p>
+                                <p class="text-sm text-gray-700">• 普通长安通卡：9折优惠</p>
+                                <p class="text-sm text-gray-700">• 学生卡：5折优惠</p>
+                                <p class="text-sm text-gray-700">• 65岁以上老人：法定节假日及非高峰时段免费</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 实用信息汇总 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 info-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-teal"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-info-circle text-teal-500 mr-3"></i>
+                    实用信息汇总
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 景区预约攻略 -->
+                    <div class="bg-teal-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-teal-800 mb-3">景区预约攻略汇总</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">秦始皇兵马俑</p>
+                                <p class="text-sm text-gray-700">预约方式："秦始皇帝陵博物院"公众号</p>
+                                <p class="text-sm text-gray-700">预约时间：提前7天，每日8:00放票</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">陕西历史博物馆</p>
+                                <p class="text-sm text-gray-700">预约方式："陕西历史博物馆"公众号</p>
+                                <p class="text-sm text-gray-700">预约时间：提前5天，每日17:00放票</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">小雁塔</p>
+                                <p class="text-sm text-gray-700">预约方式："西安博物院"公众号</p>
+                                <p class="text-sm text-gray-700">预约时间：提前7天，每日18:00放票</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 开放时间与门票价格 -->
+                    <div class="bg-teal-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-teal-800 mb-3">开放时间与门票价格</h3>
+                        <div class="space-y-3">
+                            <div>
+                                <p class="font-medium text-gray-800">秦始皇兵马俑</p>
+                                <p class="text-sm text-gray-700">开放时间：8:30-16:30</p>
+                                <p class="text-sm text-gray-700">门票：120元/人，学生票60元/人</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">华清宫</p>
+                                <p class="text-sm text-gray-700">开放时间：7:30-18:10</p>
+                                <p class="text-sm text-gray-700">门票：120元/人，学生票60元/人</p>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">西安城墙</p>
+                                <p class="text-sm text-gray-700">开放时间：8:00-20:00（永宁门至22:00）</p>
+                                <p class="text-sm text-gray-700">门票：50元/人（淡季），学生票25元/人</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 重要联系电话 -->
+                <div class="mt-6 bg-teal-50 p-5 rounded-lg">
+                    <h3 class="text-lg font-semibold text-teal-800 mb-3">重要联系电话</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div>
+                            <p class="font-medium text-gray-800">秦始皇帝陵博物院</p>
+                            <p class="text-sm text-gray-700">029-81399127（票务）</p>
+                            <p class="text-sm text-gray-700">029-81399047（讲解）</p>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-800">陕西历史博物馆</p>
+                            <p class="text-sm text-gray-700">029-85253806</p>
+                        </div>
+                        <div>
+                            <p class="font-medium text-gray-800">西安市旅游投诉热线</p>
+                            <p class="text-sm text-gray-700">12301</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 注意事项 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6 mb-6">
+            <div class="card md:col-span-4 p-6 activity-card relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-yellow"></div>
+                <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center">
+                    <i class="fa-solid fa-exclamation-triangle text-yellow-500 mr-3"></i>
+                    注意事项
+                </h2>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="bg-yellow-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-yellow-800 mb-3">预约与装备</h3>
+                        <div class="space-y-2">
+                            <p class="text-sm text-gray-700">• 所有需要预约的景点必须提前预约，现场基本不售票</p>
+                            <p class="text-sm text-gray-700">• 建议使用官方渠道预约，避免第三方加价</p>
+                            <p class="text-sm text-gray-700">• 12月中旬西安气温低，注意保暖</p>
+                            <p class="text-sm text-gray-700">• 随身携带保温杯，景区内有热水供应</p>
+                            <p class="text-sm text-gray-700">• 准备雨具，以防雨雪天气</p>
+                            <p class="text-sm text-gray-700">• 穿舒适防滑的鞋子，避免在石板路上滑倒</p>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-yellow-50 p-5 rounded-lg">
+                        <h3 class="text-lg font-semibold text-yellow-800 mb-3">游览与饮食</h3>
+                        <div class="space-y-2">
+                            <p class="text-sm text-gray-700">• 兵马俑建议安排3-4小时，最好请讲解</p>
+                            <p class="text-sm text-gray-700">• 陕西历史博物馆建议安排3小时，重点关注珍宝馆</p>
+                            <p class="text-sm text-gray-700">• 古城墙建议骑行游览，全程需要2-3小时</p>
+                            <p class="text-sm text-gray-700">• 回民街的清真餐厅较多，注意饮食禁忌</p>
+                            <p class="text-sm text-gray-700">• 肉夹馍和羊肉泡馍都是现做的，需要等待时间</p>
+                            <p class="text-sm text-gray-700">• 西安口味偏重，可要求少辣</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 结语 -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-6">
+            <div class="card md:col-span-4 p-8 flex flex-col justify-center items-center text-center relative">
+                <div class="absolute top-0 left-0 w-full h-full highlight-gradient-blue"></div>
+                <h2 class="text-3xl font-bold text-gray-800 mb-4">祝你们旅途愉快！</h2>
+                <p class="text-lg text-gray-600 mb-6">希望这份攻略能帮助你们开启一段难忘的西安之旅，在感受千年古都魅力的同时，也能品尝到最地道的陕西美食。</p>
+                <div class="flex items-center space-x-6 text-gray-500">
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-heart text-red-500 mr-2"></i>
+                        <span>西安欢迎你们</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fa-solid fa-camera text-blue-500 mr-2"></i>
+                        <span>记得多拍美照</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
